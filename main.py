@@ -9,7 +9,7 @@ JOKE = "I spent the whole meeting on mute, and it was still my biggest contribut
 def main():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(JOKE + "\n")
+        f.write(JOKE)
 
 
 if __name__ == "__main__":
